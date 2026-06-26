@@ -3,38 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" hre="./css/style.css">
+    <link rel="stylesheet" href="./css/style.css">
     <title>Cadastro</title>
 </head>
 
 <body>
     <form action="./pages/resultado.html">
-        <h1>Cadastro</h1>
+        <h1 id="titulo-form" onclick="mudar_text()" onmousemove="mudar_cor()" onmouseout="retornar_cor()">Cadastro</h1>
 
-        <label>Nome:</label>
-        <input type="text" name="nome" placeholder="Nome Completo" required>
+        <label class="textlabel">Nome:</label>
+        <input class="campotexto" type="text" name="nome" placeholder="Nome Completo" required>
 
-        <label>Email:</label>
-        <input type="email" name="email" placeholder="Insira seu email" required>
+        <label class="textlabel">Email:</label>
+        <input class="campotexto" type="email" name="email" placeholder="Insira seu email" required>
 
-        <label>Senha:</label>
-        <input type="password" name="senha" placeholder="No mínimo 8 caracteres" required>
+        <label class="textlabel">Senha:</label>
+        <input class="campotexto"type="password" name="senha" placeholder="No mínimo 8 caracteres" required>
 
         <button id="enviar" type="submit">Enviar</button>
+        
     </form>
-
-
-
-
-
-
-
-
-
-
-
+    <script src="./js/script.js"> </script>
 </body>
-
-
-
 </html>
